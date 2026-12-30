@@ -1,0 +1,9 @@
+build/
+.vs/
+.vscode/
+.idea/
+*.exe
+*.o
+*.obj
+*.ndf
+*.tmp
